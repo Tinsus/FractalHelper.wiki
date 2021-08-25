@@ -1,5 +1,5 @@
 Priorities:
-* interact makers & paths (doku)
+* interact makers & paths (docs)
 * prototype UI
 * load json
 * generate from json 
@@ -15,10 +15,10 @@ Ideas:
 Options:
 * use api?
 * show all skips independent of class
-* show all skips independant of position
-* ignore mising skip warnings (?)
+* show all skips independent of position
+* ignore missing skip warnings (?)
 * show portal skips (i have a portal)
 
 Crazy Ideas:
-* integrate arc bridge
-* message: possible skipper, ask "name"
+* integrate arc bridge: message possible skipper, "ask <name>"
+* integrate GW2-API: show daily and recs (incl. instabilities, maybe with suggestions) above the portal to enter FOTM-lobby
