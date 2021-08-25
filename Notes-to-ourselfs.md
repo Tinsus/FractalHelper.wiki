@@ -1,6 +1,7 @@
 Ideas:
 * position correction helper
 * camera correction helper
+* json to "generate" wiki
 
 Options:
 * show all skips independent of class
