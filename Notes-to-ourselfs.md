@@ -3,7 +3,7 @@ Ideas:
 * multipath trigger (e.g. old thom)
 * position correction helper (api?)
 * camera correction helper (api?)
-* (quick surrender for ui)
+* (quick surrender for ui?)
 * json to "generate" ingame wiki (layout e.g. kp.me helper)
 
 Options:
