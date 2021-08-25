@@ -1,5 +1,5 @@
 Priorities:
-* interact makers & paths (docs)
+* pathing module
 * prototype UI
 * load json
 * generate from json 
