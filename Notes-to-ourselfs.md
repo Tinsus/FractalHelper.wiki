@@ -1,3 +1,9 @@
+Priorities:
+* interact makers & paths (doku)
+* prototype UI
+* load json
+* generate from json 
+
 Ideas:
 * multiple layers for "banner" construction
 * multipath trigger (e.g. old thom)
