@@ -22,3 +22,4 @@ Options:
 Crazy Ideas:
 * integrate arc bridge: message possible skipper, "ask <name>"
 * integrate GW2-API: show daily and recs (incl. instabilities, maybe with suggestions) above the portal to enter FOTM-lobby
+* manual activated promt events/timer
